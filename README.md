@@ -1,16 +1,21 @@
-## Hi there 👋
+# Maker Cottage
 
-<!--
-**makercottage/makercottage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crochet tutorials for beginners, pottery and fiber arts. A slow-craft journal from Spain, by Sara. Every pattern is made at the workbench first, then written up.
 
-Here are some ideas to get you started:
+Maker Cottage is a slow-craft journal from Spain, written by Sara. It covers crochet tutorials for beginners, pottery and ceramics, and fiber arts such as macrame, patchwork, sewing and embroidery. It also sells digital crochet patterns as printable PDFs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Follow Maker Cottage
+
+- [Website](https://www.makercottage.com)
+- [X](https://x.com/makercottage)
+- [Instagram](https://www.instagram.com/makercottage)
+- [YouTube](https://www.youtube.com/@makercottage)
+- [Pinterest](https://www.pinterest.com/makercottage/)
+- [Tumblr](https://makercottage.tumblr.com/)
+- [Blogger](https://makercottage.blogspot.com/)
+- [WordPress](https://makercottage.wordpress.com/)
+- [Medium](https://medium.com/@makercottage)
+- [DEV.to](https://dev.to/makercottage)
+- [Notion](https://absorbing-rook-dd7.notion.site/Maker-Cottage-436946dfe422803085abc6847b60592f)
+- [Telegraph](https://telegra.ph/Maker-Cottage-12-14)
+- [Pastebin](https://pastebin.com/u/makercottage)
