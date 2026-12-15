@@ -19,6 +19,7 @@ Maker Cottage is a slow-craft journal from Spain, written by Sara. It covers cro
 - Telegraph: [https://telegra.ph/Maker-Cottage-12-14](https://telegra.ph/Maker-Cottage-12-14)
 - LiveJournal: [https://makercottage.livejournal.com/](https://makercottage.livejournal.com/)
 - Differ: [https://differ.blog/@makercottage](https://differ.blog/@makercottage)
+-  Wix: [https://makercottagee.wixsite.com/maker-cottage](https://makercottagee.wixsite.com/maker-cottage)
 
 ### Social
 
