@@ -31,6 +31,7 @@ Maker Cottage is a slow-craft journal from Spain, written by Sara. It covers cro
 - Facebook group "Crochet for Beginners: Patterns & Tutorials": [https://www.facebook.com/groups/1678043420476218](https://www.facebook.com/groups/1678043420476218)
 - Bluesky: [https://bsky.app/profile/makercottage.bsky.social](https://bsky.app/profile/makercottage.bsky.social)
 - Mastodon: [https://mastodon.social/@makercottage](https://mastodon.social/@makercottage)
+-  TikTok: [https://www.tiktok.com/@makercottage](https://www.tiktok.com/@makercottage)
 
 ### More profiles
 
